@@ -1,0 +1,1 @@
+# Choose-a-.gitignore-template6
